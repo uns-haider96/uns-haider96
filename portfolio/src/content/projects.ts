@@ -953,7 +953,7 @@ export const projects: Project[] = [
     title: "Shell-and-Tube Heat Exchanger: Design, Fabrication & Thermal Testing",
     shortTitle: "Shell-and-tube heat exchanger",
     kind: "Undergraduate course project",
-    period: "Fall 2022",
+    period: "Spring 2024",
     domain: "thermal",
     summary:
       "A baffled shell-and-tube heat exchanger sized from first principles, fabricated, and tested, with the measured energy balance agreeing with the design prediction to within 5 %.",
