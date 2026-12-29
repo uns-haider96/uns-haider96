@@ -131,7 +131,7 @@ export const training = [
 
 export const experience = [
   {
-    role: "Management Trainee Officer (Engineering)",
+    role: "Management Trainee Officer (Technical)",
     org: "DynTek Engineering Pvt Ltd",
     location: "Islamabad",
     period: "Aug 2026 – present",
